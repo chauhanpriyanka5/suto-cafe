@@ -3,82 +3,318 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Suto Cafe office-break combos at The Hive, Sector 102, Gurugram.">
-  <title>Suto Cafe | Your 10-Minute Office Escape</title>
+  <meta name="description" content="Suto Cafe at Satya The Hive, Sector 102, Gurugram — thick cold coffees, artisan hot brews, pizzas, burgers, waffles, shakes, and cozy dine-in.">
+  <title>Suto Cafe | Cozy Coffee, Bites &amp; Shakes at The Hive, Gurugram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Suto Cafe home"><span>SUTO</span> CAFE</a>
-    <a class="header-link" href="https://wa.me/918595755810" target="_blank" rel="noreferrer">Order on WhatsApp</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Suto Cafe home">
+      <svg class="brand-mark" viewBox="0 0 28 28" width="24" height="24" aria-hidden="true" fill="none">
+        <path d="M5 11h14v5a7 7 0 0 1-14 0v-5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M19 12.5h2.2a2.5 2.5 0 0 1 0 5H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M9.5 7.5c0-1.4 1.2-2 1.2-3.5M14 7.5c0-1.4 1.2-2 1.2-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <span>SUTO</span> CAFE
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#story">Our Vibe</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="button button-primary button-sm" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noreferrer">Order on WhatsApp</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </header>
 
-  <main id="top">
+  <div class="mobile-nav" id="mobile-nav" hidden>
+    <a href="#story">Our Vibe</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#visit">Visit Us</a>
+    <a class="button button-primary" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noreferrer">Order on WhatsApp</a>
+  </div>
+
+  <main id="main">
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">At The Hive, Sector 102</p>
-        <h1>Your 10-minute office escape.</h1>
-        <p class="hero-text">Fresh coffee, quick meals and a comfortable reset between meetings.</p>
+        <p class="eyebrow">Satya The Hive &bull; Sector 102, Gurugram</p>
+        <h1>Slow sips, warm plates &amp; <em>unhurried</em> conversations.</h1>
+        <p class="hero-text">
+          Your cozy neighbourhood café at The Hive — pouring thick cold coffees, velvety cappuccinos, freshly baked pizzas, crisp waffles, and indulgent shakes made to order.
+        </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#office-offer">See the office offer</a>
-          <a class="button button-quiet" href="https://www.google.com/maps/search/?api=1&query=Suto+Cafe+The+Hive+Sector+102+Gurugram" target="_blank" rel="noreferrer">Get directions</a>
+          <a class="button button-primary" href="#menu">Explore the Menu</a>
+          <a class="button button-quiet" href="https://www.google.com/maps/search/?api=1&query=Suto+Cafe+The+Hive+Sector+102+Gurugram" target="_blank" rel="noreferrer">Get Directions</a>
         </div>
-        <p class="microcopy">Walk in, order fast, take a proper break.</p>
-      </div>
-      <div class="hero-visual" role="img" aria-label="Coffee, sandwich, fries and dessert on a cafe table"></div>
-    </section>
 
-    <section class="offer-section" id="office-offer">
-      <div class="section-heading">
-        <p class="eyebrow">14-day pilot offer</p>
-        <h2>Office Break Combo</h2>
-        <p>Pick a coffee or cold coffee with a selected office snack.</p>
+        <ul class="hero-highlights" aria-label="Cafe highlights">
+          <li><strong>Cozy Dine-In</strong><span>Indoor hangout at Unit S-14</span></li>
+          <li><strong>~&#8377;600 for Two</strong><span>Pocket-friendly café plates</span></li>
+          <li><strong>Dine-In &amp; Takeaway</strong><span>Freshly prepared on order</span></li>
+        </ul>
       </div>
-      <div class="offer-card">
-        <div>
-          <p class="offer-label">Show this page at the counter</p>
-          <div class="price"><span>₹</span>159</div>
-          <p class="offer-note">A simple, quick break for nearby office teams.</p>
+
+      <div class="hero-media">
+        <div class="hero-frame">
+          <img src="hero.png" alt="Hot cappuccino with latte art, iced coffee, grilled sandwich, golden fries, and chocolate brownie on a sunlit table at Suto Cafe">
         </div>
-        <a class="button button-dark" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%20want%20to%20know%20about%20the%20Office%20Break%20Combo." target="_blank" rel="noreferrer">Ask on WhatsApp</a>
-      </div>
-      <p class="fine-print">Pilot offer. Selected items only. Ask the team for today’s available choices.</p>
-    </section>
-
-    <section class="occasions">
-      <div class="section-heading compact">
-        <p class="eyebrow">Made for the workday</p>
-        <h2>Come in for your kind of break.</h2>
-      </div>
-      <div class="occasion-grid">
-        <article><span class="number">01</span><h3>Morning start</h3><p>Coffee, breakfast, sandwiches and a calmer start.</p></article>
-        <article><span class="number">02</span><h3>Lunch reset</h3><p>Burgers, wraps, meals and drinks when you need a real pause.</p></article>
-        <article><span class="number">03</span><h3>Team break</h3><p>Meeting munch packs, coffee packs and office combos for the group.</p></article>
+        <div class="floating-note">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <strong>House-crafted daily</strong>
+            <p>Hot brews, cold coffees &amp; warm café plates</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="menu-strip">
-      <div>
-        <p class="eyebrow">On the menu</p>
-        <h2>Coffee. Food. Something sweet.</h2>
-        <p>Hot coffee and espresso, cold coffee, burgers, sandwiches, wraps, meals, mocktails, waffles, shakes and snacks.</p>
+    <section class="story-section" id="story">
+      <div class="section-head">
+        <p class="eyebrow">Welcome to Suto</p>
+        <h2>A warm corner for good coffee, comfort food &amp; easy evenings.</h2>
+        <p class="section-lead">Whether you are dropping in for a catch-up over thick cold coffee, a casual date, or a late-afternoon waffle craving, every plate leaves our counter warm and fresh.</p>
       </div>
-      <a class="button button-primary" href="https://wa.me/918595755810" target="_blank" rel="noreferrer">Browse on WhatsApp</a>
+
+      <div class="pillar-grid">
+        <article class="pillar-card">
+          <span class="pillar-num">01</span>
+          <h3>Crafted Coffees &amp; Coolers</h3>
+          <p>Silky cappuccinos, signature thick cold coffees, iced teas, fruit smoothies, and citrusy mocktails blended fresh to order.</p>
+        </article>
+
+        <article class="pillar-card">
+          <span class="pillar-num">02</span>
+          <h3>Fresh Kitchen Comforts</h3>
+          <p>Crisp thin-crust pizzas, grilled sandwiches, juicy burgers, stuffed wraps, creamy pastas, garlic bread, and loaded cheesy fries.</p>
+        </article>
+
+        <article class="pillar-card">
+          <span class="pillar-num">03</span>
+          <h3>Waffles, Shakes &amp; Hangouts</h3>
+          <p>Warm chocolate-drizzled Belgian waffles, fudgy brownies, and rich milkshakes in an inviting, laid-back café setting.</p>
+        </article>
+      </div>
     </section>
 
-    <section class="visit" id="visit">
-      <div>
-        <p class="eyebrow">Find Suto</p>
-        <h2>Step out of the office. Step into Suto.</h2>
-        <p>2nd Floor, Unit S-14, The Hive, Sector 102, Dwarka Expressway, Gurugram.</p>
+    <section class="menu-section" id="menu">
+      <div class="menu-top">
+        <div class="section-head">
+          <p class="eyebrow">On the Menu</p>
+          <h2>From thick cold coffee to crispy waffles.</h2>
+          <p class="section-lead">Browse our café favourites by mood. Tap any section to filter or message us on WhatsApp for today's fresh specials.</p>
+        </div>
+
+        <div class="menu-filters" role="group" aria-label="Filter menu categories">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Favourites</button>
+          <button class="filter-btn" type="button" data-filter="coffee" aria-pressed="false">Coffee &amp; Coolers</button>
+          <button class="filter-btn" type="button" data-filter="kitchen" aria-pressed="false">Kitchen &amp; Bites</button>
+          <button class="filter-btn" type="button" data-filter="sweet" aria-pressed="false">Waffles &amp; Shakes</button>
+        </div>
       </div>
-      <div class="visit-actions">
-        <a class="button button-light" href="https://www.google.com/maps/search/?api=1&query=Suto+Cafe+The+Hive+Sector+102+Gurugram" target="_blank" rel="noreferrer">Get directions</a>
-        <a class="phone" href="tel:+918595755810">8595755810</a>
+
+      <div class="menu-grid">
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-card-head">
+            <span class="menu-tag">Coffee Bar</span>
+            <span class="menu-badge">House Favourite</span>
+          </div>
+          <h3>Signature Thick Cold Coffee</h3>
+          <p>Rich, creamy, slow-blended cold coffee served tall over ice — our most-ordered sip for Gurugram afternoons.</p>
+          <a class="menu-link" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%27d%20like%20to%20order%20Signature%20Thick%20Cold%20Coffee." target="_blank" rel="noreferrer">Order on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-card-head">
+            <span class="menu-tag">Espresso &amp; Hot</span>
+            <span class="menu-badge">Freshly Pulled</span>
+          </div>
+          <h3>Cappuccinos, Lattes &amp; Espresso</h3>
+          <p>Balanced espresso topped with velvety micro-foam, classic Americanos, mocha, and comforting hot chocolate.</p>
+          <a class="menu-link" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%27d%20like%20to%20order%20Hot%20Coffee." target="_blank" rel="noreferrer">Order on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-card-head">
+            <span class="menu-tag">Refreshers</span>
+            <span class="menu-badge">Chilled</span>
+          </div>
+          <h3>Mocktails &amp; Iced Teas</h3>
+          <p>Mint mojitos, zesty coolers, and chilled peach &amp; lemon iced teas crafted to pair with savoury plates.</p>
+          <a class="menu-link" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20what%20mocktails%20and%20iced%20teas%20are%20available%20today%3F" target="_blank" rel="noreferrer">Ask on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="menu-card" data-category="kitchen">
+          <div class="menu-card-head">
+            <span class="menu-tag">From the Oven</span>
+            <span class="menu-badge">Crowd Pleaser</span>
+          </div>
+          <h3>Artisan Pizzas &amp; Garlic Bread</h3>
+          <p>Crisp golden crusts topped with melted mozzarella, roasted veggies, paneer, and warm herb-buttered garlic bread.</p>
+          <a class="menu-link" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%27d%20like%20to%20know%20your%20pizza%20options." target="_blank" rel="noreferrer">Order on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="menu-card" data-category="kitchen">
+          <div class="menu-card-head">
+            <span class="menu-tag">Handhelds</span>
+            <span class="menu-badge">Grilled Fresh</span>
+          </div>
+          <h3>Grilled Sandwiches, Burgers &amp; Wraps</h3>
+          <p>Toasted paneer &amp; veggie club sandwiches, crispy patty burgers, and hearty wraps grilled golden on the press.</p>
+          <a class="menu-link" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%27d%20like%20to%20order%20sandwiches%20or%20wraps." target="_blank" rel="noreferrer">Order on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="menu-card" data-category="kitchen">
+          <div class="menu-card-head">
+            <span class="menu-tag">Table Shares</span>
+            <span class="menu-badge">Best Paired</span>
+          </div>
+          <h3>Pasta, Loaded Fries &amp; Café Maggi</h3>
+          <p>Creamy white &amp; pink-sauce pastas, herb-seasoned cheesy fries, and comforting spiced Maggi bowls for the table.</p>
+          <a class="menu-link" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%27d%20like%20to%20order%20pasta%20or%20loaded%20fries." target="_blank" rel="noreferrer">Order on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="menu-card" data-category="sweet">
+          <div class="menu-card-head">
+            <span class="menu-tag">Sweet Plates</span>
+            <span class="menu-badge">Served Warm</span>
+          </div>
+          <h3>Belgian Waffles &amp; Fudge Brownies</h3>
+          <p>Crisp-edged Belgian waffles drizzled with dark chocolate and roasted nuts, plus warm walnut chocolate brownies.</p>
+          <a class="menu-link" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%27d%20like%20to%20order%20Belgian%20Waffles." target="_blank" rel="noreferrer">Order on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="menu-card" data-category="sweet">
+          <div class="menu-card-head">
+            <span class="menu-tag">Thick Blends</span>
+            <span class="menu-badge">Indulgent</span>
+          </div>
+          <h3>Milkshakes &amp; Smoothies</h3>
+          <p>Velvety chocolate, Oreo, caramel, and seasonal fruit smoothies spun thick and topped for pure sweet comfort.</p>
+          <a class="menu-link" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20what%20shakes%20and%20smoothies%20are%20available%3F" target="_blank" rel="noreferrer">Ask on WhatsApp &rarr;</a>
+        </article>
+      </div>
+
+      <div class="special-banner">
+        <div class="special-copy">
+          <p class="eyebrow eyebrow-cream">Daily Counter Special</p>
+          <div class="special-title-row">
+            <div class="special-price"><span>&#8377;</span>159</div>
+            <div>
+              <h3>Café Coffee &amp; Snack Combo</h3>
+              <p>Pair a hot coffee or signature cold coffee with a selected freshly made café snack. Show this page at our counter.</p>
+            </div>
+          </div>
+          <p class="special-fine">Selected items only. Ask our barista team for today's available pairings.</p>
+        </div>
+        <a class="button button-cream" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%20want%20to%20know%20about%20today%27s%20%E2%82%B9159%20Coffee%20%26%20Snack%20Combo." target="_blank" rel="noreferrer">Ask About Today's Combo</a>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-head">
+        <p class="eyebrow">At the Table</p>
+        <h2>Made to share, sip, and linger over.</h2>
+        <p class="section-lead">Sunlight through the windows, warm ceramics on the table, and comfort food freshly plated.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="assets/coffee-pour.jpg" alt="Iced cold coffee with a green straw beside a hot cappuccino with rosetta latte art at Suto Cafe" loading="lazy">
+          <figcaption>
+            <strong>Hot &amp; Iced Coffee Bar</strong>
+            <span>Slow-blended cold coffee &amp; velvety espresso</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="assets/cafe-bites.jpg" alt="Thin-crust pizza, grilled wrap, and seasoned golden fries served on sage-green ceramic plates" loading="lazy">
+          <figcaption>
+            <strong>Fresh Café Kitchen</strong>
+            <span>Pizzas, grilled wraps &amp; herb-seasoned fries</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="assets/waffle-shake.jpg" alt="Warm golden Belgian waffle with dark chocolate drizzle and nuts next to a tall thick chocolate milkshake" loading="lazy">
+          <figcaption>
+            <strong>Waffles &amp; Thick Shakes</strong>
+            <span>Crispy Belgian waffles &amp; cold chocolate blends</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="visit-layout">
+        <div class="visit-info">
+          <p class="eyebrow eyebrow-cream">Visit Suto Cafe</p>
+          <h2>Pull up a chair at The Hive.</h2>
+          <p class="visit-address">
+            Unit S-14, 2nd Floor, Satya The Hive,<br>
+            Sector 102, Dwarka Expressway, Gurugram, Haryana
+          </p>
+
+          <div class="visit-pills">
+            <span>Dine-In Seating</span>
+            <span>Counter Takeaway</span>
+            <span>WhatsApp &amp; Delivery</span>
+          </div>
+
+          <div class="visit-actions">
+            <a class="button button-cream" href="https://www.google.com/maps/search/?api=1&query=Suto+Cafe+The+Hive+Sector+102+Gurugram" target="_blank" rel="noreferrer">Open in Google Maps</a>
+            <a class="button button-outline-light" href="https://wa.me/918595755810?text=Hi%20Suto%20Cafe%2C%20I%27d%20like%20to%20order%20or%20reserve%20a%20table." target="_blank" rel="noreferrer">Message on WhatsApp</a>
+          </div>
+        </div>
+
+        <aside class="visit-card" aria-label="Contact and café details">
+          <div class="visit-card-row">
+            <span class="visit-label">Call or WhatsApp</span>
+            <a class="visit-value phone-link" href="tel:+918595755810">+91 85957 55810</a>
+          </div>
+          <div class="visit-card-row">
+            <span class="visit-label">Location</span>
+            <span class="visit-value">2nd Floor, Unit S-14, Satya The Hive, Sector 102</span>
+          </div>
+          <div class="visit-card-row">
+            <span class="visit-label">Average Spend</span>
+            <span class="visit-value">Approx. &#8377;600 for two</span>
+          </div>
+          <div class="visit-card-row">
+            <span class="visit-label">Great For</span>
+            <span class="visit-value">Coffee dates, casual hangouts &amp; evening bites</span>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><span>SUTO CAFE</span><span>Office breaks, made better.</span></footer>
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <strong>SUTO CAFE</strong>
+      <span>Sector 102, Dwarka Expressway, Gurugram</span>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#story">Our Vibe</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="tel:+918595755810">85957 55810</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
